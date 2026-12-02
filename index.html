@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>try{if(localStorage.getItem("halden:lang")==="ro"){document.documentElement.classList.add("i18n-pending");setTimeout(function(){document.documentElement.classList.remove("i18n-pending")},1500)}}catch(e){}</script>
+  <title data-i18n="meta.home.title">Halden &amp; Co. — Private Real Estate</title>
+  <meta name="description" data-i18n-attr="content:meta.home.desc" content="Halden & Co. represents exceptional residences across California, Florida, New York, Colorado and the Caribbean. Discreet advice, international reach." />
+  <meta name="theme-color" content="#292820" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@400;500;600&display=swap&subset=latin-ext" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <img
+          src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=80"
+          srcset="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80 800w,
+                  https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80 1400w,
+                  https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2400&q=80 2400w"
+          sizes="100vw"
+          data-i18n-attr="alt:home.heroAlt"
+          alt="Contemporary residence glowing at dusk, framed by trees and a manicured lawn"
+          fetchpriority="high" />
+      </div>
+
+      <div class="container hero__inner">
+        <span class="eyebrow blur-in" style="--d:0" data-i18n="home.eyebrow">Private Real Estate · Est. 2004</span>
+        <h1 class="hero__title" id="hero-title">
+          <span class="line"><span data-i18n="home.h1a">Extraordinary</span></span>
+          <span class="line"><span data-i18n="home.h1b">homes, quietly</span></span>
+          <span class="line"><span data-i18n="home.h1c"><em class="display-italic">represented.</em></span></span>
+        </h1>
+
+        <div class="hero__row">
+          <p class="hero__sub blur-in" style="--d:1" data-i18n="home.sub">From oceanfront villas in Malibu to full-floor penthouses above Manhattan, we advise a private few on the homes that define a life.</p>
+        </div>
+
+        <form class="search-glass blur-in" style="--d:2" id="hero-search" role="search" data-i18n-attr="aria-label:search.aria" aria-label="Find a residence">
+          <div class="search-field">
+            <label for="hs-region" data-i18n="search.location">Location</label>
+            <select id="hs-region" name="region">
+              <option value="" data-i18n="opt.anywhere">Anywhere</option>
+              <option value="California" data-i18n="region.California">California</option>
+              <option value="Florida" data-i18n="region.Florida">Florida</option>
+              <option value="New York" data-i18n="region.New York">New York</option>
+              <option value="Colorado" data-i18n="region.Colorado">Colorado</option>
+              <option value="Caribbean" data-i18n="region.Caribbean">Caribbean</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label for="hs-type" data-i18n="search.residence">Residence</label>
+            <select id="hs-type" name="type">
+              <option value="" data-i18n="opt.allTypes">All types</option>
+              <option value="Estate" data-i18n="type.Estate">Estate</option>
+              <option value="Villa" data-i18n="type.Villa">Villa</option>
+              <option value="Residence" data-i18n="type.Residence">Residence</option>
+              <option value="Penthouse" data-i18n="type.Penthouse">Penthouse</option>
+              <option value="Beach House" data-i18n="type.Beach House">Beach House</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label for="hs-price" data-i18n="search.price">Price</label>
+            <select id="hs-price" name="price">
+              <option value="" data-i18n="opt.anyPrice">Any price</option>
+              <option value="0-15000000" data-i18n="opt.upTo15">Up to $15M</option>
+              <option value="15000000-25000000" data-i18n="opt.15to25">$15M – $25M</option>
+              <option value="25000000-999999999" data-i18n="opt.over25">$25M +</option>
+            </select>
+          </div>
+          <button class="btn btn--light" type="submit">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="btn-label" data-i18n="search.btn">Search</span>
+          </button>
+        </form>
+
+        <div class="hero__meta blur-in" style="--d:3">
+          <a class="hero__featured" href="property.html?id=the-glasshouse" data-i18n="home.featuredMeta">Featured · <strong>The Glasshouse</strong>, Bel Air</a>
+          <span class="scroll-cue"><span class="scroll-cue__line"></span><span data-i18n="home.scroll">Scroll to discover</span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Marquee ===== -->
+    <div class="marquee" data-i18n-attr="aria-label:home.marquee" aria-label="Markets we serve">
+      <div class="marquee__track">
+        <div class="marquee__item">Malibu</div><div class="marquee__item">Bel Air</div><div class="marquee__item">Montecito</div>
+        <div class="marquee__item">Palm Beach</div><div class="marquee__item">Aspen</div><div class="marquee__item">Miami Beach</div>
+        <div class="marquee__item">The Hamptons</div><div class="marquee__item">Manhattan</div><div class="marquee__item" data-i18n="loc.turks">Turks &amp; Caicos</div>
+        <div class="marquee__dup" aria-hidden="true">
+          <div class="marquee__item">Malibu</div><div class="marquee__item">Bel Air</div><div class="marquee__item">Montecito</div>
+          <div class="marquee__item">Palm Beach</div><div class="marquee__item">Aspen</div><div class="marquee__item">Miami Beach</div>
+          <div class="marquee__item">The Hamptons</div><div class="marquee__item">Manhattan</div><div class="marquee__item" data-i18n="loc.turks">Turks &amp; Caicos</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Intro ===== -->
+    <section class="section">
+      <div class="container intro">
+        <div>
+          <span class="eyebrow" data-reveal data-i18n="home.introEyebrow">The House of Halden</span>
+        </div>
+        <div>
+          <p class="intro__statement" data-reveal="words" data-i18n="home.intro">For two decades we have represented homes that are <em>rarely seen</em> and <em>never repeated</em>. Our work is quiet, precise and deeply personal, because the right home is never just a transaction.</p>
+          <div class="stats">
+            <div class="stat" data-reveal style="--i:0">
+              <div class="stat__value" data-i18n="home.stat1v">$<span data-count="4.2">4.2</span><sup>B</sup></div>
+              <p class="stat__label" data-i18n="home.stat1">In residential sales</p>
+            </div>
+            <div class="stat" data-reveal style="--i:1">
+              <div class="stat__value" data-i18n="home.stat2v"><span data-count="20">20</span><sup>yrs</sup></div>
+              <p class="stat__label" data-i18n="home.stat2">Representing exceptional homes</p>
+            </div>
+            <div class="stat" data-reveal style="--i:2">
+              <div class="stat__value"><span data-count="38">38</span></div>
+              <p class="stat__label" data-i18n="home.stat3">Countries our buyers call home</p>
+            </div>
+            <div class="stat" data-reveal style="--i:3">
+              <div class="stat__value"><span data-count="64">64</span><sup>%</sup></div>
+              <p class="stat__label" data-i18n="home.stat4">Of sales completed off-market</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Featured ===== -->
+    <section class="section" style="padding-top:0" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <span class="eyebrow" data-reveal data-i18n="home.featEyebrow">Featured Residences</span>
+            <h2 class="h2" id="featured-title" data-reveal style="--i:1; margin-top:1.25rem" data-i18n="home.featTitle">A considered <em class="display-italic">collection</em></h2>
+          </div>
+          <div data-reveal style="--i:2">
+            <p class="lead" style="margin-bottom:1.5rem" data-i18n="home.featLead">Each home we take on is chosen for its architecture, its setting and the life it makes possible.</p>
+            <a class="link-arrow" href="properties.html"><span data-i18n="home.viewAll">View all residences</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+        <div class="featured-grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===== Philosophy ===== -->
+    <section class="section on-dark" id="philosophy" aria-labelledby="philosophy-title">
+      <div class="container showcase">
+        <div class="showcase__media" data-reveal="clip">
+          <img data-parallax="0.08"
+               src="https://images.unsplash.com/photo-1505843513577-22bb7d21e455?auto=format&fit=crop&w=1200&h=1500&q=80"
+               srcset="https://images.unsplash.com/photo-1505843513577-22bb7d21e455?auto=format&fit=crop&w=700&h=875&q=80 700w,
+                       https://images.unsplash.com/photo-1505843513577-22bb7d21e455?auto=format&fit=crop&w=1200&h=1500&q=80 1200w"
+               sizes="(min-width: 960px) 50vw, 100vw"
+               data-i18n-attr="alt:home.philAlt"
+               alt="Classical estate with illuminated windows at twilight" loading="lazy" />
+          <a class="showcase__caption" href="property.html?id=maison-clair">
+            <span><strong>Maison Clair</strong><br />Montecito, California</span>
+            <span data-i18n="home.captionPrice">$31,000,000</span>
+          </a>
+        </div>
+        <div>
+          <span class="eyebrow" data-reveal data-i18n="home.philEyebrow">Our Philosophy</span>
+          <h2 class="h2" id="philosophy-title" data-reveal style="--i:1; margin:1.25rem 0 1.5rem" data-i18n="home.philTitle">Fewer homes.<br /><em class="display-italic">Far greater care.</em></h2>
+          <p class="lead" data-reveal style="--i:2" data-i18n="home.philLead">We limit the number of residences we represent each year, so every client receives the full attention of a partner from first conversation to final signature.</p>
+          <div class="pillars">
+            <div class="pillar" data-reveal style="--i:0">
+              <span class="pillar__num">01</span>
+              <div><h3 data-i18n="home.p1t">Discretion by default</h3><p data-i18n="home.p1">Off-market introductions, private previews and NDAs as standard. Many of our sales are never publicly listed.</p></div>
+            </div>
+            <div class="pillar" data-reveal style="--i:1">
+              <span class="pillar__num">02</span>
+              <div><h3 data-i18n="home.p2t">Editorial presentation</h3><p data-i18n="home.p2">Architectural photography, film and printed monographs that present each home as the singular work it is.</p></div>
+            </div>
+            <div class="pillar" data-reveal style="--i:2">
+              <span class="pillar__num">03</span>
+              <div><h3 data-i18n="home.p3t">A global private network</h3><p data-i18n="home.p3">Relationships with family offices, advisors and buyers across 38 countries, cultivated over twenty years.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Collections ===== -->
+    <section class="section" aria-labelledby="collections-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <span class="eyebrow" data-reveal data-i18n="home.destEyebrow">Destinations</span>
+            <h2 class="h2" id="collections-title" data-reveal style="--i:1; margin-top:1.25rem" data-i18n="home.destTitle">Where we <em class="display-italic">live</em></h2>
+          </div>
+          <p class="lead" data-reveal style="--i:2" data-i18n="home.destLead">Local partners in each of our markets, working as one firm.</p>
+        </div>
+        <div class="collections">
+          <a class="collection" href="properties.html?region=California" data-reveal style="--i:0">
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=700&h=1000&q=80" alt="" loading="lazy" />
+            <div class="collection__body">
+              <span class="collection__count" data-collection-count="California"></span>
+              <span class="collection__name" data-i18n="region.California">California</span>
+              <span class="collection__more"><span data-i18n="home.explore">Explore</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </div>
+          </a>
+          <a class="collection" href="properties.html?region=Florida" data-reveal style="--i:1">
+            <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=700&h=1000&q=80" alt="" loading="lazy" />
+            <div class="collection__body">
+              <span class="collection__count" data-collection-count="Florida"></span>
+              <span class="collection__name" data-i18n="region.Florida">Florida</span>
+              <span class="collection__more"><span data-i18n="home.explore">Explore</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </div>
+          </a>
+          <a class="collection" href="properties.html?region=New%20York" data-reveal style="--i:2">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=700&h=1000&q=80" alt="" loading="lazy" />
+            <div class="collection__body">
+              <span class="collection__count" data-collection-count="New York"></span>
+              <span class="collection__name" data-i18n="region.New York">New York</span>
+              <span class="collection__more"><span data-i18n="home.explore">Explore</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </div>
+          </a>
+          <a class="collection" href="properties.html?region=Colorado" data-reveal style="--i:3">
+            <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=700&h=1000&q=80" alt="" loading="lazy" />
+            <div class="collection__body">
+              <span class="collection__count" data-collection-count="Colorado"></span>
+              <span class="collection__name" data-i18n="region.Colorado">Colorado</span>
+              <span class="collection__more"><span data-i18n="home.explore">Explore</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Masked statement ===== -->
+    <section class="section masked" style="padding-top:0" aria-labelledby="craft-title">
+      <div class="container">
+        <span class="eyebrow" data-reveal data-i18n="home.sellEyebrow">Selling with Halden</span>
+        <h2 class="h2" id="craft-title" data-reveal style="--i:1; margin:1.25rem auto 0; max-width:16ch" data-i18n="home.sellTitle">Every home has a story. We tell it <em class="display-italic">beautifully.</em></h2>
+        <div class="masked__media" data-reveal style="--i:2">
+          <img src="https://images.unsplash.com/photo-1613553507747-5f8d62ad5904?auto=format&fit=crop&w=1800&h=1012&q=80"
+               srcset="https://images.unsplash.com/photo-1613553507747-5f8d62ad5904?auto=format&fit=crop&w=900&h=506&q=80 900w,
+                       https://images.unsplash.com/photo-1613553507747-5f8d62ad5904?auto=format&fit=crop&w=1800&h=1012&q=80 1800w"
+               sizes="(min-width: 1100px) 1100px, 100vw"
+               data-i18n-attr="alt:home.sellAlt"
+               alt="Courtyard pool and lantern-lit loggia at dusk" loading="lazy" />
+        </div>
+        <div class="masked__split">
+          <h3 class="h3" data-reveal data-i18n="home.mktTitle">Marketing,<br /><em class="display-italic">crafted with purpose.</em></h3>
+          <div data-reveal style="--i:1">
+            <p class="muted" style="margin-bottom:1.25rem" data-i18n="home.mkt">Film, photography, print and private events, planned around the one buyer your home is waiting for.</p>
+            <a class="link-arrow" href="contact.html?topic=Selling"><span data-i18n="home.requestVal">Request a valuation</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials ===== -->
+    <section class="section section--espresso on-dark" data-i18n-attr="aria-label:home.testimonials" aria-label="Client testimonials">
+      <div class="container">
+        <figure class="quote">
+          <span class="quote__mark" aria-hidden="true">“</span>
+          <div class="quote__slides" aria-live="polite">
+            <div class="quote__slide is-active">
+              <blockquote data-i18n="home.q1">Julian found us a home that was never on the market, then negotiated it with a calm we will never forget. Halden felt less like an agency and more like family.</blockquote>
+              <figcaption data-i18n="home.q1c">Private client · Malibu</figcaption>
+            </div>
+            <div class="quote__slide">
+              <blockquote data-i18n="home.q2">They sold our Palm Beach estate in eleven days, entirely off-market, above our asking. The presentation alone was worthy of a gallery.</blockquote>
+              <figcaption data-i18n="home.q2c">Sellers · Palm Beach</figcaption>
+            </div>
+            <div class="quote__slide">
+              <blockquote data-i18n="home.q3">Buying from overseas felt impossible until we met Isabel. Every viewing, every document, every detail was handled before we thought to ask.</blockquote>
+              <figcaption data-i18n="home.q3c">International buyers · Manhattan</figcaption>
+            </div>
+          </div>
+          <div class="quote__dots" role="group" data-i18n-attr="aria-label:home.qGroup" aria-label="Choose testimonial">
+            <button class="quote__dot" type="button" data-i18n-attr="aria-label:home.qDot1" aria-label="Testimonial 1" aria-current="true"></button>
+            <button class="quote__dot" type="button" data-i18n-attr="aria-label:home.qDot2" aria-label="Testimonial 2"></button>
+            <button class="quote__dot" type="button" data-i18n-attr="aria-label:home.qDot3" aria-label="Testimonial 3"></button>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== Advisors ===== -->
+    <section class="section" id="advisors" aria-labelledby="advisors-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <span class="eyebrow" data-reveal data-i18n="home.advEyebrow">Our Advisors</span>
+            <h2 class="h2" id="advisors-title" data-reveal style="--i:1; margin-top:1.25rem" data-i18n="home.advTitle">The people behind<br /><em class="display-italic">every introduction</em></h2>
+          </div>
+          <p class="lead" data-reveal style="--i:2" data-i18n="home.advLead">Partners, never juniors. Your advisor is with you from the first private viewing to the day you receive the keys.</p>
+        </div>
+        <div class="agents" id="agents"></div>
+      </div>
+    </section>
+
+    <!-- ===== CTA / Valuation ===== -->
+    <section class="section cta" aria-labelledby="cta-title">
+      <div class="cta__bg"><img data-parallax="0.06" src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2000&q=75" alt="" loading="lazy" /></div>
+      <div class="container cta__grid">
+        <div>
+          <span class="eyebrow" data-reveal data-i18n="home.ctaEyebrow">Private Valuation</span>
+          <h2 class="h2" id="cta-title" data-reveal style="--i:1; margin:1.25rem 0 1.5rem" data-i18n="home.ctaTitle">Considering a sale? <em class="display-italic">Begin with a conversation.</em></h2>
+          <p class="lead" data-reveal style="--i:2" data-i18n="home.ctaLead">A partner will prepare a confidential valuation of your home, with a view of today's buyers and an honest strategy, whether you sell this season or in five years.</p>
+        </div>
+        <form class="form-card form-card--glass" data-validate="valuation" novalidate data-reveal style="--i:1">
+          <div class="form-grid form-grid--2">
+            <div class="field">
+              <label for="v-name" data-i18n="form.name">Full name</label>
+              <input id="v-name" name="name" autocomplete="name" required />
+              <span class="field__error" data-i18n="form.nameErr">Please tell us your name.</span>
+            </div>
+            <div class="field">
+              <label for="v-email" data-i18n="form.email">Email</label>
+              <input id="v-email" name="email" type="email" autocomplete="email" required />
+              <span class="field__error" data-i18n="form.emailErr">Please enter a valid email address, for example name@domain.com.</span>
+            </div>
+            <div class="field span-2">
+              <label for="v-address" data-i18n="val.address">Property address</label>
+              <input id="v-address" name="address" autocomplete="street-address" required />
+              <span class="field__error" data-i18n="val.addressErr">Please enter the property address.</span>
+            </div>
+            <div class="field span-2">
+              <label for="v-timeline" data-i18n="val.timeline">Timeline</label>
+              <select id="v-timeline" name="timeline">
+                <option value="exploring" data-i18n="val.t1">Exploring options</option>
+                <option value="6-months" data-i18n="val.t2">Within 6 months</option>
+                <option value="6-12-months" data-i18n="val.t3">6–12 months</option>
+                <option value="over-a-year" data-i18n="val.t4">Over a year</option>
+              </select>
+            </div>
+            <div class="span-2">
+              <button class="btn btn--light btn--block" type="submit"><span data-i18n="val.submit">Request my valuation</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              <p class="form-note" data-i18n="val.note">Strictly confidential. We never share your details.</p>
+            </div>
+          </div>
+          <div class="form-success" role="status">
+            <svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg>
+            <h3 data-i18n="form.thanks">Thank you.</h3>
+            <p class="muted" data-i18n="val.success">A partner will be in touch within one business day to arrange your private valuation.</p>
+            <p class="form-demo" data-i18n="form.demo">Demonstration site — no message has been sent.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

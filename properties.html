@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>try{if(localStorage.getItem("halden:lang")==="ro"){document.documentElement.classList.add("i18n-pending");setTimeout(function(){document.documentElement.classList.remove("i18n-pending")},1500)}}catch(e){}</script>
+  <title data-i18n="meta.list.title">Residences for Sale — Halden &amp; Co.</title>
+  <meta name="description" data-i18n-attr="content:meta.list.desc" content="Browse exceptional estates, villas, penthouses and beach houses represented by Halden & Co." />
+  <meta name="theme-color" content="#f7f5f0" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="properties" class="nav-solid">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" data-i18n-attr="aria-label:crumb.aria" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="crumb.home">Home</a><span aria-hidden="true">/</span><span aria-current="page" data-i18n="crumb.residences">Residences</span>
+        </nav>
+        <div class="section-head section-head--split" style="margin-bottom:0">
+          <div>
+            <h1 class="page-hero__title blur-in" data-i18n="list.title">Residences <em class="display-italic">for sale</em></h1>
+            <p class="portfolio-meta blur-in" style="--d:1" id="portfolio-meta"></p>
+          </div>
+          <p class="lead blur-in" style="--d:1" data-i18n="list.lead">A curated portfolio of estates, villas, penthouses and beach houses, several offered privately and shown by appointment only.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" style="padding-bottom:var(--section)" data-i18n-attr="aria-label:list.results" aria-label="Search results">
+      <form class="toolbar" id="filters" role="search" data-i18n-attr="aria-label:list.filters" aria-label="Filter residences">
+        <div class="toolbar__grid">
+          <div class="tool tool--search">
+            <label for="f-q" data-i18n="list.search">Search</label>
+            <input id="f-q" name="q" type="search" data-i18n-attr="placeholder:list.searchPh" placeholder="Name, city or feature" autocomplete="off" />
+          </div>
+          <div class="tool">
+            <label for="f-region" data-i18n="list.location">Location</label>
+            <select id="f-region" name="region"><option value="" data-i18n="opt.anywhere">Anywhere</option></select>
+          </div>
+          <div class="tool">
+            <label for="f-type" data-i18n="list.type">Type</label>
+            <select id="f-type" name="type"><option value="" data-i18n="opt.allTypes">All types</option></select>
+          </div>
+          <div class="tool">
+            <label for="f-price" data-i18n="list.price">Price</label>
+            <select id="f-price" name="price">
+              <option value="" data-i18n="opt.anyPrice">Any price</option>
+              <option value="0-15000000" data-i18n="opt.upTo15">Up to $15M</option>
+              <option value="15000000-25000000" data-i18n="opt.15to25">$15M – $25M</option>
+              <option value="25000000-999999999" data-i18n="opt.over25">$25M +</option>
+            </select>
+          </div>
+          <div class="tool">
+            <label for="f-beds" data-i18n="list.beds">Bedrooms</label>
+            <select id="f-beds" name="beds">
+              <option value="" data-i18n="list.any">Any</option>
+              <option value="4">4+</option>
+              <option value="5">5+</option>
+              <option value="6">6+</option>
+              <option value="7">7+</option>
+            </select>
+          </div>
+          <button class="toolbar__reset" type="button" data-reset data-i18n="list.reset">Reset</button>
+        </div>
+      </form>
+
+      <div class="results-bar">
+        <p class="results-count" id="results-count" aria-live="polite"></p>
+        <div class="view-toggle">
+          <label class="chip"><input type="checkbox" id="saved-only" /><span data-i18n="list.savedOnly">Saved only</span></label>
+          <div class="sort">
+            <label for="f-sort" class="sr-only" data-i18n="list.sortBy">Sort by</label>
+            <select id="f-sort" name="sort" form="filters" class="sort__select">
+              <option value="" data-i18n="list.sortFeatured">Featured</option>
+              <option value="price-desc" data-i18n="list.sortDesc">Price: high to low</option>
+              <option value="price-asc" data-i18n="list.sortAsc">Price: low to high</option>
+              <option value="size" data-i18n="list.sortSize">Largest first</option>
+              <option value="newest" data-i18n="list.sortNew">Newest build</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="sr-only" data-i18n="list.matching">Matching residences</h2>
+      <div class="grid-cards" id="listing-grid"></div>
+
+      <div class="empty-state" role="status">
+        <h3 data-i18n="list.emptyTitle">Nothing here <em class="display-italic">yet</em></h3>
+        <p></p>
+        <button class="btn btn--ghost" type="button" data-reset data-i18n="list.clear">Clear filters</button>
+      </div>
+    </section>
+
+    <section class="section cta on-dark" aria-labelledby="private-title">
+      <div class="cta__bg"><img data-parallax="0.06" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=75" alt="" loading="lazy" /></div>
+      <div class="container" style="max-width:56rem;text-align:center">
+        <span class="eyebrow" data-reveal data-i18n="list.offEyebrow">Off-Market</span>
+        <h2 class="h2" id="private-title" data-reveal style="--i:1;margin:1.25rem 0 1.5rem" data-i18n="list.offTitle">Some of our finest homes are <em class="display-italic">never listed.</em></h2>
+        <p class="lead" data-reveal style="--i:2;margin:0 auto 2.5rem" data-i18n="list.offLead">Tell us what you're searching for and a partner will introduce residences that match, in confidence.</p>
+        <a class="btn btn--light" href="contact.html?topic=Buying" data-reveal style="--i:3"><span data-i18n="list.offBtn">Request private access</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

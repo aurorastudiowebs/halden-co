@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>try{if(localStorage.getItem("halden:lang")==="ro"){document.documentElement.classList.add("i18n-pending");setTimeout(function(){document.documentElement.classList.remove("i18n-pending")},1500)}}catch(e){}</script>
+  <title>Residence — Halden &amp; Co.</title>
+  <meta name="description" content="An exceptional residence represented by Halden & Co." />
+  <meta name="theme-color" content="#f7f5f0" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="property" class="nav-solid">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="page-hero" style="padding-bottom:0">
+      <div class="container">
+        <nav class="breadcrumbs" data-i18n-attr="aria-label:crumb.aria" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="crumb.home">Home</a><span aria-hidden="true">/</span>
+          <a href="properties.html" data-i18n="crumb.residences">Residences</a><span aria-hidden="true">/</span>
+          <span aria-current="page" data-p="crumb"></span>
+        </nav>
+
+        <div class="section-head section-head--split" style="margin-bottom:0">
+          <div>
+            <div style="display:flex;gap:.5rem;margin-bottom:1.25rem" class="blur-in">
+              <span class="badge badge--dark" data-p="status"></span>
+              <span class="badge" style="box-shadow:0 0 0 1px var(--line)" data-p="type"></span>
+            </div>
+            <h1 class="page-hero__title blur-in" style="--d:1" data-p="title"></h1>
+            <p class="p-card__loc blur-in" style="--d:2;font-size:var(--fs-base);margin-top:1rem"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span data-p="location"></span></p>
+          </div>
+          <div class="blur-in" style="--d:2;display:flex;gap:.75rem;align-items:center">
+            <button class="fav-btn" style="position:static;box-shadow:0 0 0 1px var(--line)" type="button" data-p="fav" data-fav="" aria-pressed="false" aria-label="Save residence"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></button>
+            <button class="icon-btn" type="button" id="share-btn" data-i18n-attr="aria-label:prop.share" aria-label="Share this residence"><svg class="icon" aria-hidden="true"><use href="#i-share"/></svg></button>
+          </div>
+        </div>
+
+        <div class="gallery" id="gallery"></div>
+      </div>
+    </section>
+
+    <div class="container detail">
+      <div>
+        <div class="facts" id="facts"></div>
+
+        <span class="eyebrow" data-reveal data-i18n="prop.residence">The Residence</span>
+        <p class="intro__statement" style="margin:1.25rem 0 2.5rem;max-width:40rem" data-reveal data-p="summary"></p>
+        <div class="prose" id="description" data-reveal></div>
+
+        <div style="margin-top:4rem" data-reveal>
+          <span class="eyebrow" data-i18n="prop.features">Features &amp; Amenities</span>
+          <ul class="features" id="features"></ul>
+        </div>
+
+        <div style="margin-top:4rem" data-reveal>
+          <span class="eyebrow" data-i18n="prop.viewEyebrow">Arrange a Private Viewing</span>
+          <h2 class="h3" style="margin:1rem 0 2rem" data-i18n="prop.viewTitle">See it <em class="display-italic">in person</em></h2>
+          <form class="form-card" data-validate="viewing" novalidate>
+            <div class="form-grid form-grid--2">
+              <input type="hidden" name="property" id="enquiry-property" />
+              <div class="field">
+                <label for="e-name" data-i18n="form.name">Full name</label>
+                <input id="e-name" name="name" autocomplete="name" required />
+                <span class="field__error" data-i18n="form.nameErr">Please tell us your name.</span>
+              </div>
+              <div class="field">
+                <label for="e-email" data-i18n="form.email">Email</label>
+                <input id="e-email" name="email" type="email" autocomplete="email" required />
+                <span class="field__error" data-i18n="form.emailErr">Please enter a valid email address, for example name@domain.com.</span>
+              </div>
+              <div class="field">
+                <label for="e-phone" data-i18n="form.phoneOpt">Phone <span class="muted">(optional)</span></label>
+                <input id="e-phone" name="phone" type="tel" autocomplete="tel" />
+                <span class="field__error" data-i18n="form.phoneErr">Please check this phone number (at least 7 digits).</span>
+              </div>
+              <div class="field">
+                <label for="e-date" data-i18n="prop.date">Preferred date</label>
+                <input id="e-date" name="date" type="date" />
+              </div>
+              <div class="field span-2">
+                <label for="e-msg" data-i18n="prop.message">Message</label>
+                <textarea id="e-msg" name="message" data-i18n-attr="placeholder:prop.messagePh" placeholder="Anything we should know before your visit?"></textarea>
+              </div>
+              <div class="span-2">
+                <button class="btn btn--block" type="submit"><span data-i18n="prop.request">Request viewing</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+                <p class="form-note" data-i18n="prop.note">Viewings are by appointment and may require proof of funds.</p>
+              </div>
+            </div>
+            <div class="form-success" role="status">
+              <svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg>
+              <h3 data-i18n="prop.received">Request received.</h3>
+              <p class="muted" id="enquiry-success"></p>
+              <p class="form-demo" data-i18n="form.demo">Demonstration site — no message has been sent.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <aside class="sidebar" data-i18n-attr="aria-label:prop.aside" aria-label="Price and advisor">
+        <div class="price-card">
+          <span class="eyebrow" data-i18n="prop.offered">Offered at</span>
+          <p class="price-card__price" data-p="price"></p>
+          <div class="agent-mini" id="agent-mini"></div>
+          <div class="price-card__actions">
+            <a class="btn" href="#e-name" data-i18n="prop.book">Book a viewing</a>
+            <a class="icon-btn" style="flex:none;width:52px;height:52px" id="agent-call" href="#"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></a>
+            <a class="icon-btn" style="flex:none;width:52px;height:52px" id="agent-mail" href="#"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
+          </div>
+        </div>
+
+        <form class="price-card calc" id="calc" aria-labelledby="calc-title" onsubmit="return false">
+          <h2 class="h4" id="calc-title" style="font-size:1.6rem" data-i18n="prop.calcTitle">Estimate payments</h2>
+          <div class="calc__row">
+            <label for="c-down"><span data-i18n="prop.down">Down payment</span> <output id="out-down" for="c-down"></output></label>
+            <input id="c-down" name="down" type="range" min="10" max="60" step="5" value="30" />
+          </div>
+          <div class="calc__row">
+            <label for="c-rate"><span data-i18n="prop.rate">Interest rate</span> <output id="out-rate" for="c-rate"></output></label>
+            <input id="c-rate" name="rate" type="range" min="3" max="9" step="0.125" value="6.25" />
+          </div>
+          <div class="calc__row">
+            <label for="c-term"><span data-i18n="prop.term">Term</span> <output id="out-term" for="c-term"></output></label>
+            <input id="c-term" name="term" type="range" min="10" max="30" step="5" value="30" />
+          </div>
+          <div class="calc__result" aria-live="polite">
+            <span data-i18n="prop.estimate">Estimated principal &amp; interest</span>
+            <strong id="out-pay"></strong>
+          </div>
+          <p class="form-note" style="margin:0" data-i18n="prop.calcNote">Illustrative only. Excludes taxes, insurance and fees.</p>
+        </form>
+      </aside>
+    </div>
+
+    <section class="section section--champagne" aria-labelledby="similar-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <h2 class="h2" id="similar-title" data-reveal data-i18n="prop.similar">You may also <em class="display-italic">consider</em></h2>
+          <a class="link-arrow" href="properties.html" data-reveal style="--i:1"><span data-i18n="prop.allRes">All residences</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="grid-cards" id="similar"></div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="lightbox" id="lightbox" data-i18n-attr="aria-label:prop.gallery" aria-label="Photo gallery">
+    <div class="lightbox__top">
+      <span id="lb-count" aria-live="polite"></span>
+      <button class="lightbox__btn" type="button" id="lb-close" data-i18n-attr="aria-label:prop.closeGallery" aria-label="Close gallery"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="lightbox__stage">
+      <img id="lb-img" alt="" />
+      <button class="lightbox__btn lightbox__nav lightbox__nav--prev" type="button" id="lb-prev" data-i18n-attr="aria-label:prop.prev" aria-label="Previous photo"><svg class="icon" aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+      <button class="lightbox__btn lightbox__nav lightbox__nav--next" type="button" id="lb-next" data-i18n-attr="aria-label:prop.next" aria-label="Next photo"><svg class="icon" aria-hidden="true"><use href="#i-chev-r"/></svg></button>
+    </div>
+    <div class="lightbox__thumbs" id="lb-thumbs"></div>
+  </dialog>
+
+  <footer id="site-footer"></footer>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

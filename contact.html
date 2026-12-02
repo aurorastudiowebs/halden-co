@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>try{if(localStorage.getItem("halden:lang")==="ro"){document.documentElement.classList.add("i18n-pending");setTimeout(function(){document.documentElement.classList.remove("i18n-pending")},1500)}}catch(e){}</script>
+  <title data-i18n="meta.contact.title">Private Consultation — Halden &amp; Co.</title>
+  <meta name="description" data-i18n-attr="content:meta.contact.desc" content="Arrange a confidential consultation with a Halden & Co. partner about buying, selling or investing in exceptional real estate." />
+  <meta name="theme-color" content="#f7f5f0" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="contact" class="nav-solid">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" data-i18n-attr="aria-label:crumb.aria" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="crumb.home">Home</a><span aria-hidden="true">/</span><span aria-current="page" data-i18n="crumb.contact">Contact</span>
+        </nav>
+        <h1 class="page-hero__title blur-in" style="max-width:14ch" data-i18n="contact.title">A private <em class="display-italic">conversation</em></h1>
+      </div>
+    </section>
+
+    <section class="container contact-grid" style="padding-bottom:var(--section)">
+      <div>
+        <p class="lead blur-in" style="--d:1" data-i18n="contact.lead">Whether you are buying, selling or simply curious about the value of your home, a partner will respond personally within one business day.</p>
+
+        <figure class="duo" data-reveal>
+          <img class="duo__a" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&h=1100&q=80"
+               data-i18n-attr="alt:contact.imgA" alt="Light-filled living room with leather and timber furnishings" loading="lazy" width="900" height="1100" />
+          <img class="duo__b" src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=700&h=520&q=80"
+               data-i18n-attr="alt:contact.imgB" alt="Modern facade and pool in afternoon light" loading="lazy" width="700" height="520" />
+          <figcaption class="duo__cap" data-i18n="contact.atelier">The Halden offices, by appointment</figcaption>
+        </figure>
+
+        <h2 class="sr-only" data-i18n="contact.offices">Our offices</h2>
+        <div class="offices">
+          <div class="office" data-reveal style="--i:0">
+            <h3>Beverly Hills</h3>
+            <p>9450 Wilshire Blvd, Suite 300</p>
+            <a class="icon-btn" href="tel:+13105550142" data-i18n-attr="aria-label:contact.callBH" aria-label="Call the Beverly Hills office"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></a>
+          </div>
+          <div class="office" data-reveal style="--i:1">
+            <h3>Palm Beach</h3>
+            <p>240 Worth Avenue</p>
+            <a class="icon-btn" href="tel:+13055550187" data-i18n-attr="aria-label:contact.callPB" aria-label="Call the Palm Beach office"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></a>
+          </div>
+          <div class="office" data-reveal style="--i:2">
+            <h3>Aspen</h3>
+            <p>415 E Hyman Avenue</p>
+            <a class="icon-btn" href="tel:+19705550119" data-i18n-attr="aria-label:contact.callAS" aria-label="Call the Aspen office"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></a>
+          </div>
+          <div class="office" data-reveal style="--i:3">
+            <h3>New York</h3>
+            <p>720 Madison Avenue, 12th Floor</p>
+            <a class="icon-btn" href="tel:+12125550163" data-i18n-attr="aria-label:contact.callNY" aria-label="Call the New York office"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <form class="form-card" data-validate="consultation" novalidate data-reveal>
+        <div class="form-grid form-grid--2">
+          <fieldset class="field span-2 fieldset-plain">
+            <legend class="legend" data-i18n="contact.interest">I'm interested in</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="interest" value="Buying" checked /><span data-i18n="contact.buying">Buying</span></label>
+              <label class="chip"><input type="radio" name="interest" value="Selling" /><span data-i18n="contact.selling">Selling</span></label>
+              <label class="chip"><input type="radio" name="interest" value="Investing" /><span data-i18n="contact.investing">Investing</span></label>
+              <label class="chip"><input type="radio" name="interest" value="Other" /><span data-i18n="contact.other">Something else</span></label>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="c-name" data-i18n="form.name">Full name</label>
+            <input id="c-name" name="name" autocomplete="name" required />
+            <span class="field__error" data-i18n="form.nameErr">Please tell us your name.</span>
+          </div>
+          <div class="field">
+            <label for="c-email" data-i18n="form.email">Email</label>
+            <input id="c-email" name="email" type="email" autocomplete="email" required />
+            <span class="field__error" data-i18n="form.emailErr">Please enter a valid email address, for example name@domain.com.</span>
+          </div>
+          <div class="field">
+            <label for="c-phone" data-i18n="form.phoneOpt">Phone <span class="muted">(optional)</span></label>
+            <input id="c-phone" name="phone" type="tel" autocomplete="tel" />
+            <span class="field__error" data-i18n="form.phoneErr">Please check this phone number (at least 7 digits).</span>
+          </div>
+          <div class="field">
+            <label for="c-budget" data-i18n="contact.budget">Budget</label>
+            <select id="c-budget" name="budget">
+              <option value="undisclosed" data-i18n="contact.b0">Prefer not to say</option>
+              <option value="5-10M" data-i18n="contact.b1">$5M – $10M</option>
+              <option value="10-20M" data-i18n="contact.b2">$10M – $20M</option>
+              <option value="20-40M" data-i18n="contact.b3">$20M – $40M</option>
+              <option value="40M+" data-i18n="contact.b4">$40M +</option>
+            </select>
+          </div>
+          <div class="field span-2">
+            <label for="c-msg" data-i18n="contact.help">How can we help?</label>
+            <textarea id="c-msg" name="message" required data-i18n-attr="placeholder:contact.helpPh" placeholder="Tell us about the home you're looking for, or the one you own."></textarea>
+            <span class="field__error" data-i18n="contact.helpErr">Please add a short message.</span>
+          </div>
+          <div class="field span-2 field--consent">
+            <input id="c-consent" name="consent" type="checkbox" required />
+            <label for="c-consent" data-i18n="contact.consent">I agree to be contacted by Halden &amp; Co. about my enquiry.</label>
+            <span class="field__error" data-i18n="contact.consentErr">Please confirm we may contact you.</span>
+          </div>
+          <div class="span-2">
+            <button class="btn btn--block" type="submit"><span data-i18n="contact.send">Send enquiry</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+        </div>
+        <div class="form-success" role="status">
+          <svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg>
+          <h3 data-i18n="form.thanks">Thank you.</h3>
+          <p class="muted" data-i18n="contact.success">Your message is with our partners. Expect a personal reply within one business day.</p>
+          <p class="form-demo" data-i18n="form.demo">Demonstration site — no message has been sent.</p>
+        </div>
+      </form>
+    </section>
+
+    <section class="section section--champagne" aria-labelledby="faq-title">
+      <div class="container" style="max-width:62rem">
+        <span class="eyebrow" data-reveal data-i18n="contact.faqEyebrow">Questions</span>
+        <h2 class="h2" id="faq-title" data-reveal style="--i:1;margin:1.25rem 0 3rem" data-i18n="contact.faqTitle">Often <em class="display-italic">asked</em></h2>
+        <div class="faq" data-reveal style="--i:2">
+          <details>
+            <summary><span data-i18n="contact.q1">How do off-market sales work?</span> <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <p data-i18n="contact.a1">We introduce your home privately to qualified buyers in our network, without public advertising. Viewings are by appointment, and details are shared only under NDA where you wish.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="contact.q2">Do you represent international buyers?</span> <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <p data-i18n="contact.a2">Yes. Buyers from 38 countries have purchased through Halden. We coordinate virtual viewings, legal and tax advisors, and every step of closing remotely if needed.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="contact.q3">What does a private valuation include?</span> <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <p data-i18n="contact.a3">A partner visits your home, reviews comparable private and public sales, and prepares a written valuation with a recommended strategy and timeline. It is free and confidential.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="contact.q4">Which markets do you cover?</span> <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <p data-i18n="contact.a4">Our offices are in Beverly Hills, Palm Beach, Aspen and New York, and we represent homes across California, Florida, Colorado, New York and the Caribbean.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
